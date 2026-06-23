@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MangaStars</title>
+    <link rel="stylesheet" href="./css/Home.css">
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+</head>
+<body>
+    <header class="site-header">
+        <h1><a href="Home.html">MangaStars</a></h1>
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="ph ph-list"></i>
+        </div> 
+        
+       <ul class="nav-menu">
+    <li class="search">
+      <span class="search-icon material-symbols-outlined">search</span>
+      <input class="search-input" type="search" placeholder="Search">
+    </li>
+
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="Genre.html">Genre</a></li>
+    <li><a href="#">Discord</a></li>
+
+    <li class="nav-icon" id="loginBtn">
+      <img src="./pic/icon.png" alt="Site Icon" class="site-icon">
+    </li>
+  </ul>
+    </header>
+
+    <div class="banner-container">
+        <div class="banner-slideshow">
+            
+            <div class="banner-slide fade">
+                <img src="./pic/naruto banner.jpg" alt="Banner 1" class="banner-bg-image">
+                <div class="overlay"></div> <div class="slide-content">
+                    <div class="cover-art">
+                        <img src="./pic/naruto.jpg" alt="Manga Cover 1" class="cover-image">
+                    </div>
+                    <div class="manga-info">
+                        <h2>Naruto Shippuden</h2>
+                        <div class="tags"><span>ACTION</span><span>COMEDY</span><span>Shonen</span><span>Fantasy</span><span>Martial Arts</span></div>
+                        <p>物語は、四代目火影が九尾の狐を小さな赤ん坊の腹に封印するところから始まります。その赤ん坊は後にうずまきナルトとして知られるようになります。彼は愚かで反抗的な忍者学校の生徒で、里である木ノ葉隠れの里で頻繁に問題を起こします。彼の悪行の一つは、火影の石像を破壊することです。不思議なことに、里の長を冒涜するナルトは、将来、次の火影になることを夢見ています。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="banner-slide fade">
+                <img src="./pic/onepiece banner.jpg" alt="Banner 2" class="banner-bg-image">
+                <div class="overlay"></div>
+                <div class="slide-content">
+                    <div class="cover-art">
+                        <img src="./pic/onepiece.jpg" alt="Manga Cover 2" class="cover-image">
+                    </div>
+                    <div class="manga-info">
+                        <h2>One Piece</h2>
+                        <div class="tags"><span>ACTION</span><span>SHONEN</span><span>Adventure</span><span>Comedy</span><span>Pirate fiction</span></div>
+                        <p>物語は、悪魔の実を食べたことでゴムの能力を手に入れた少年、モンキー・D・ルフィが、次の海賊王になるために船出するところから始まります。彼は、剣士のロロノア・ゾロや航海士のナミなど、個性豊かな仲間を集めて麦わらの一味を結成し、危険な偉大なる航路（グランドライン）を旅します。彼らの冒険には、強力な敵との戦い、ユニークな島々や神話上の生き物で満たされた世界の探検、そして「ひとつなぎの大秘宝（ワンピース）」と呼ばれる謎の財宝の秘密を解き明かすことが含まれます。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="banner-slide fade">
+                <img src="./pic/DB banner.jpg" alt="Banner 3" class="banner-bg-image">
+                <div class="overlay"></div>
+                <div class="slide-content">
+                    <div class="cover-art">
+                        <img src="./pic/DB.png" alt="Manga Cover 3" class="cover-image">
+                    </div>
+                    <div class="manga-info">
+                        <h2>DragonBall</h2>
+                        <div class="tags"><span>Shonen</span><span>Action</span><span>Adventure</span><span>Comedy</span><span>FANTASY</span><span>Science Fiction</span></div>
+                        <p>このシリーズは、孫悟空という名の少年が、ボーイフレンドを願うために七つのドラゴンボールを集める旅をしている少女、ブルマに出会うことで人生が変わる物語です。彼らは一緒に冒険に乗り出し、それが武術の道へと導き、そしてますます強力になる敵との戦いへと発展していきます。悟空が子供から大人へと成長するにつれて、彼の旅は、地球外からの脅威や宇宙を揺るがす戦いに満ちた、緊迫感のあるアクションシリーズへと進化していきます。 </p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+        <div style="text-align:center" class="dot-container">
+            <span class="dot" onclick="currentSlide(1)"></span> 
+            <span class="dot" onclick="currentSlide(2)"></span> 
+            <span class="dot" onclick="currentSlide(3)"></span> 
+        </div>
+
+    </div>
+
+    <main>
+        <div class="manga-list-section">
+            <h2>Latest Update</h2>
+            <div class="manga-grid">
+                <div class="manga-card">
+                    <a href="Chapter.html" class="manga-link">
+                        <img src="./pic/naruto.jpg" alt="Naruto Cover" class="card-cover">
+                        <div class="card-info">
+                            <h3 class="card-title">Naruto</h3>
+                            <div class="chapter-info">
+                                <div class="chapter-item">
+                                    <span class="chapter-num">Chapter 100</span>
+                                    <span class="chapter-date">2023/8/1</span>
+                                </div>
+                                <div class="chapter-item">
+                                    <span class="chapter-num">Chapter 99</span>
+                                    <span class="chapter-date">2023/9/16</span>
+                                </div>
+                                <div class="chapter-item">
+                                    <span class="chapter-num">Chapter 98</span>
+                                    <span class="chapter-date">2023/9/22</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="manga-card">
+                    <a href="One piece.html" class="manga-link">
+                        <img src="./pic/onepiece.jpg" alt="One Piece Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">One Piece</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 1100</span><span class="chapter-date">2024/1/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1099</span><span class="chapter-date">2023/12/24</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1098</span><span class="chapter-date">2023/12/17</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="Dragonball.html" class="manga-link">
+                        <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover"><div class="card-info"><h3 class="card-title">Dragon Ball Super</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="Momotaro.html" class="manga-link">
+                        <img src="./pic/momotaro.png" alt="momotaro Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Momotaro</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 1</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 2</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 3</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/onepiece.jpg" alt="One Piece Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">One Piece</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 1100</span><span class="chapter-date">2024/1/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1099</span><span class="chapter-date">2023/12/24</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1098</span><span class="chapter-date">2023/12/17</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Dragon Ball Super</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/naruto.jpg" alt="Naruto Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Naruto</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 100</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 99</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/onepiece.jpg" alt="One Piece Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">One Piece</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 1100</span><span class="chapter-date">2024/1/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1099</span><span class="chapter-date">2023/12/24</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1098</span><span class="chapter-date">2023/12/17</span></div></div></div></a></div>
+            </div>
+        </div>
+
+        <div class="manga-list-section">
+            <h2>New Manga</h2>
+            <div class="manga-grid">
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Dragon Ball Super</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/naruto.jpg" alt="Naruto Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Naruto</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 100</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 99</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/onepiece.jpg" alt="One Piece Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">One Piece</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 1100</span><span class="chapter-date">2024/1/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1099</span><span class="chapter-date">2023/12/24</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1098</span><span class="chapter-date">2023/12/17</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Dragon Ball Super</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/naruto.jpg" alt="Naruto Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Naruto</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 100</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 99</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/onepiece.jpg" alt="One Piece Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">One Piece</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 1100</span><span class="chapter-date">2024/1/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1099</span><span class="chapter-date">2023/12/24</span></div><div class="chapter-item"><span class="chapter-num">Chapter 1098</span><span class="chapter-date">2023/12/17</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Dragon Ball Super</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+                <div class="manga-card">
+                    <a href="#" class="manga-link">
+                        <img src="./pic/naruto.jpg" alt="Naruto Cover" class="card-cover">
+                        <div class="card-info"><h3 class="card-title">Naruto</h3><div class="chapter-info"><div class="chapter-item"><span class="chapter-num">Chapter 100</span><span class="chapter-date">2023/8/1</span></div><div class="chapter-item"><span class="chapter-num">Chapter 99</span><span class="chapter-date">2023/9/16</span></div><div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/9/22</span></div></div></div></a></div>
+            </div>
+        </div>
+
+    </main>
+    <footer>&copy; 2025 HashimotoTomoki. All rights reserved.</footer>
+  <!-- CHATBOT -->
+<div class="chatbot-container">
+  <div class="chatbot-header" onclick="toggleChatbot()">
+    <i class="ph ph-robot"></i>
+    <span>Manga Assistant</span>
+    <i class="ph ph-x chatbot-close"></i>
+  </div>
+
+  <div class="chatbot-body">
+    <div class="messages" id="chatMessages">
+      <p class="chatbot-message incoming">
+        👋 MangaAssistantです。今日はどんなマンガをお探しですか？ジャンルかタイトルを入力して検索してみてください！
+      </p>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="chatInput" placeholder="Cari Manga..." />
+      <button id="sendBtn"><i class="ph ph-arrow-right"></i></button>
+    </div>
+  </div>
+</div>
+    
+     <dialog id="loginDialog">
+    <div id="loginWrapper">
+      <header id="loginHeader">
+        <h2>Login</h2>
+        <button type="button" id="closeBtn" class="material-icons">close</button>
+      </header>
+      <div>
+        <label for="userId">ID:</label>
+        <input type="text" name="userId" id="userId">
+      </div>
+      <div>
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password">
+      </div>
+      <button type="submit" id="submitBtn">Login</button>
+    </div>
+  </dialog>
+
+
+    <script src="java/Home.js"></script>
+</body>
+</html>

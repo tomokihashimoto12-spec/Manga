@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MangaStars Genre</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/Genre.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <h1><a href="Home.html">MangaStars</a></h1>
+    <div class="menu-icon" onclick="toggleMenu()">
+        <i class="ph ph-list"></i>
+    </div>
+
+    <ul class="nav-menu">
+        <li class="search">
+            <span class="search-icon material-symbols-outlined">search</span>
+            <input class="search-input" type="search" placeholder="Search">
+        </li>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Genre.html">Genre</a></li>
+        <li><a href="#">Discord</a></li>
+        <li class="nav-icon" id="loginBtn">
+            <img src="./pic/icon.png" alt="Site Icon" class="site-icon">
+        </li>
+    </ul>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="genre-page-main">
+
+    <!-- FILTER SECTION -->
+    <div class="filter-section">
+        <h2>Filter</h2>
+
+        <!-- MAIN FILTER BUTTONS -->
+        <div class="main-filters">
+            <button class="filter-button active-filter">Type <span class="filter-value">All</span></button>
+            <button class="filter-button active-filter">Status <span class="filter-value">All</span></button>
+            <button class="filter-button active-filter">Rated <span class="filter-value">All</span></button>
+            <button class="filter-button active-filter">Score <span class="filter-value">All</span></button>
+            <button class="filter-button active-filter">Season <span class="filter-value">All</span></button>
+            <button class="filter-button active-filter">Language <span class="filter-value">All</span></button>
+        </div>
+
+        <!-- DATE & SORT FILTER -->
+        <div class="date-sort-filters">
+            <div class="date-filter-group">
+                <button class="date-button">Start Date</button>
+                <button class="date-button">Year</button>
+                <button class="date-button">Month</button>
+                <button class="date-button">Day</button>
+            </div>
+            <div class="date-filter-group">
+                <button class="date-button">End Date</button>
+                <button class="date-button">Year</button>
+                <button class="date-button">Month</button>
+                <button class="date-button">Day</button>
+            </div>
+            <button class="sort-button">Sort <span class="filter-value">Default</span></button>
+        </div>
+
+        <!-- GENRE TAGS -->
+        <h2 class="genre-heading">Genre</h2>
+        <div class="genre-tags">
+            <button class="genre-tag">Action</button>
+            <button class="genre-tag">Adventure</button>
+            <button class="genre-tag">Cars</button>
+            <button class="genre-tag">Comedy</button>
+            <button class="genre-tag">Dementia</button>
+            <button class="genre-tag">Demons</button>
+            <button class="genre-tag">Drama</button>
+            <button class="genre-tag">Ecchi</button>
+            <button class="genre-tag">Fantasy</button>
+            <button class="genre-tag">Game</button>
+            <button class="genre-tag">Harem</button>
+            <button class="genre-tag">Historical</button>
+            <button class="genre-tag">Horror</button>
+            <button class="genre-tag">Isekai</button>
+            <button class="genre-tag">Josei</button>
+            <button class="genre-tag">Kids</button>
+            <button class="genre-tag">Magic</button>
+            <button class="genre-tag">Martial Arts</button>
+            <button class="genre-tag">Mecha</button>
+            <button class="genre-tag">Military</button>
+            <button class="genre-tag">Music</button>
+            <button class="genre-tag">Mystery</button>
+            <button class="genre-tag">Parody</button>
+            <button class="genre-tag">Police</button>
+            <button class="genre-tag">Psychological</button>
+            <button class="genre-tag">Romance</button>
+            <button class="genre-tag">Samurai</button>
+            <button class="genre-tag">School</button>
+            <button class="genre-tag">Sci-Fi</button>
+            <button class="genre-tag">Seinen</button>
+            <button class="genre-tag">Shoujo</button>
+            <button class="genre-tag">Shoujo Ai</button>
+            <button class="genre-tag">Shounen</button>
+            <button class="genre-tag">Shounen Ai</button>
+            <button class="genre-tag">Slice of Life</button>
+            <button class="genre-tag">Space</button>
+            <button class="genre-tag">Sports</button>
+            <button class="genre-tag">Super Power</button>
+            <button class="genre-tag">Supernatural</button>
+            <button class="genre-tag">Thriller</button>
+            <button class="genre-tag">Vampire</button>
+        </div>
+
+        <button class="apply-filter-button">Filter</button>
+    </div>
+
+    <!-- MANGA GRID -->
+    <div class="manga-list-section">
+        <div class="manga-grid">
+            <!-- MANGA CARD TEMPLATE -->
+            <div class="manga-card">
+                <a href="Chapter.html" class="manga-link">
+                    <img src="./pic/naruto.jpg" alt="Naruto Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Naruto</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 100</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 99</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="manga-card">
+                <a href="One piece.html" class="manga-link">
+                    <img src="./pic/onepiece.jpg" alt="One Piece Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">One Piece</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1100</span><span class="chapter-date">2024/1/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1099</span><span class="chapter-date">2023/12/24</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1098</span><span class="chapter-date">2023/12/17</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="manga-card">
+                <a href="Dragonball.html" class="manga-link">
+                    <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Dragon Ball Super</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+             <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Dragon Ball Super</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+             <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Dragon Ball Super</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+             <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Dragon Ball Super</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+             <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Dragon Ball Super</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+             <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/DB.png" alt="Dragon Ball Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Dragon Ball Super</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 97</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 96</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+              <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/naruto.jpg" alt="Naruto Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Naruto</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 100</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 99</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+               <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/onepiece.jpg" alt="One Piece Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">One Piece</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1100</span><span class="chapter-date">2024/1/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1099</span><span class="chapter-date">2023/12/24</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1098</span><span class="chapter-date">2023/12/17</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+              <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/naruto.jpg" alt="Naruto Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">Naruto</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 100</span><span class="chapter-date">2023/8/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 99</span><span class="chapter-date">2023/9/16</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 98</span><span class="chapter-date">2023/9/22</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+             <div class="manga-card">
+                <a href="#" class="manga-link">
+                    <img src="./pic/onepiece.jpg" alt="One Piece Cover" class="card-cover">
+                    <div class="card-info">
+                        <h3 class="card-title">One Piece</h3>
+                        <div class="chapter-info">
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1100</span><span class="chapter-date">2024/1/1</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1099</span><span class="chapter-date">2023/12/24</span></div>
+                            <div class="chapter-item"><span class="chapter-num">Chapter 1098</span><span class="chapter-date">2023/12/17</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Tambahkan card manga lain dengan cara yang sama -->
+        </div>
+    </div>
+
+</main>
+<footer>&copy; 2025 HashimotoTomoki. All rights reserved.</footer>
+  <!-- CHATBOT -->
+<div class="chatbot-container">
+  <div class="chatbot-header" onclick="toggleChatbot()">
+    <i class="ph ph-robot"></i>
+    <span>Manga Assistant</span>
+    <i class="ph ph-x chatbot-close"></i>
+  </div>
+
+  <div class="chatbot-body">
+    <div class="messages" id="chatMessages">
+      <p class="chatbot-message incoming">
+        👋 MangaAssistantです。今日はどんなマンガをお探しですか？ジャンルかタイトルを入力して検索してみてください！
+      </p>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="chatInput" placeholder="Cari Manga..." />
+      <button id="sendBtn"><i class="ph ph-arrow-right"></i></button>
+    </div>
+  </div>
+</div>
+<!-- LOGIN DIALOG -->
+<dialog id="loginDialog">
+    <div id="loginWrapper">
+        <header id="loginHeader">
+            <h2>Login</h2>
+            <button type="button" id="closeBtn" class="material-icons">close</button>
+        </header>
+        <div>
+            <label for="userId">ID:</label>
+            <input type="text" name="userId" id="userId">
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password">
+        </div>
+        <button type="submit" id="submitBtn">Login</button>
+    </div>
+</dialog>
+
+<!-- SCRIPT -->
+<script src="java/Genre.js"></script>
+</body>
+</html>

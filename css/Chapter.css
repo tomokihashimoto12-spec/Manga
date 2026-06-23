@@ -1,0 +1,724 @@
+/* ==================================== */
+/* GLOBAL & HEADER STYLES */
+/* ==================================== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white; 
+    color: #333;
+}
+
+main {
+    /* Beri jarak dari fixed header */
+    padding-top: 60px; 
+}
+
+/* Header Styling */
+.site-header {
+    background-color: rgba(255, 255, 255, 0.98);
+    padding: 0 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 a {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: oblique;
+  color: #007bff;
+  margin: 10px 0;
+  text-decoration: none !important;
+}
+
+.nav-menu {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-menu li {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+}
+
+.nav-menu a:hover, .nav-menu li:hover {
+    color: #ff6600; /* Warna hover MangaDex */
+}
+
+.site-icon {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.menu-icon {
+    font-size: 35px;
+    display: none;
+    cursor: pointer;
+}
+
+/* Search Bar Styling */
+.search {
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: #f0f0f0;
+}
+
+.search-input {
+    font-size: 14px;
+    color: #333;
+    margin-left: 8px;
+    outline: none;
+    border: none;
+    background: transparent;
+    width: 200px;
+    transition: width 0.3s ease;
+}
+
+.search-input:focus {
+    width: 250px;
+}
+
+.search-icon {
+    color: #999;
+    font-size: 1.2rem;
+}
+
+/* ==================================== */
+/* LOGIN DIALOG STYLES */
+/* ==================================== */
+#loginDialog {
+    width: 90%;
+    max-width: 400px;
+    border: 0;
+    /* Ubah path gambar login sesuai struktur folder Anda */
+    background-image: url(../pic/login.jpg); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+#loginDialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+#loginHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#loginHeader h2 {
+    font-size: 1.5em;
+    margin: 0;
+}
+
+#closeBtn {
+    font-size: 1.5em;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    color: #333;
+}
+
+#loginWrapper div {
+    margin-bottom: 15px;
+}
+
+#loginWrapper label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#loginWrapper input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#submitBtn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 1.1em;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#submitBtn:hover {
+    background-color: #0056b3;
+}
+
+/* ==================================== */
+/* MANGA DETAIL STYLES (SESUAI GAMBAR) */
+/* ==================================== */
+.manga-detail-container {
+    position: relative;
+    /* Ganti URL ke gambar cover Anda untuk efek latar belakang */
+    background-image: url('pic/image_a9799f.jpg'); 
+    background-size: cover;
+    background-position: center 30%;
+    padding: 50px 0 20px 0;
+    min-height: 400px;
+    overflow: hidden; /* Penting untuk blur */
+}
+
+.backdrop-blur {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* Efek blur */
+    backdrop-filter: blur(15px); 
+    -webkit-backdrop-filter: blur(15px); /* Dukungan Webkit */
+    background-color: rgba(255, 255, 255, 0.8); /* Lapisan transparan */
+    z-index: 1;
+}
+
+.manga-content-wrapper {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.manga-cover img {
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.manga-info-area {
+    flex-grow: 1;
+}
+
+.manga-title {
+    font-size: 2.2rem;
+    margin: 0 0 5px 0;
+    color: #222;
+    line-height: 1.2;
+}
+
+.alt-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #666;
+    margin: 0 0 10px 0;
+}
+
+.author {
+    font-size: 0.9rem;
+    color: #999;
+    margin-bottom: 15px;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.add-to-library, .start-reading {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s ease;
+}
+
+.add-to-library {
+    background-color: #ff6600; /* Warna utama (Orange) */
+    color: white;
+}
+
+.add-to-library:hover {
+    background-color: #e65c00;
+}
+
+.start-reading {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ccc;
+    text-decoration: none !important;
+}
+
+
+.start-reading:hover {
+    background-color: #e2e2e2;  
+}
+
+.share-btn, .more-btn {
+    width: 40px;
+    height: 40px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #333;
+    transition: background-color 0.2s;
+}
+
+.share-btn:hover, .more-btn:hover {
+    background-color: #e2e2e2;
+}
+
+/* Meta Data (Rating, Followers, etc.) */
+.manga-meta {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 1.0rem;
+    color: #555;
+}
+
+.manga-meta i {
+    margin-right: 5px;
+    color: #ffc107; /* Warna Bintang/Icon */
+}
+
+/* Tag List */
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+    /* Jaga agar teks deskripsi tidak menabrak cover di layar lebar */
+    max-width: 800px; 
+}
+
+.tag {
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.tag.suggested {
+    background-color: #ffedd5;
+    color: #7c2d12;
+}
+
+.tag.status-full-color {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.tag.status-ongoing {
+    background-color: #d1fae5;
+    color: #065f46;
+    display: flex;
+    align-items: center;
+}
+
+.tag.status-ongoing i {
+    color: #10b981;
+    font-size: 0.5rem;
+    margin-right: 5px;
+}
+
+.description {
+    line-height: 1.6;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+
+/* ==================================== */
+/* CHATBOT STYLES (Floating Assistant) */
+/* (Dibuat lebih ringkas) */
+/* ==================================== */
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 320px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  overflow: hidden;
+  font-family: "Arial", sans-serif;
+}
+
+.chatbot-header {
+  background: #007bff;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.chatbot-body {
+  display: none;
+  flex-direction: column;
+  height: 380px;
+}
+
+.chatbot-body.active {
+  display: flex;
+}
+
+.messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chatbot-message {
+  padding: 8px 12px;
+  border-radius: 15px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.chatbot-message.incoming {
+  background: #e5e5ea;
+  align-self: flex-start;
+}
+
+.chatbot-message.outgoing {
+  background: #007bff;
+  color: white;
+  align-self: flex-end;
+}
+
+.chat-link-btn {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 5px;
+  transition: 0.3s;
+}
+
+.chat-link-btn:hover {
+  background: #0056b3;
+}
+
+
+.input-area {
+    display: flex;
+    padding: 10px 15px;
+    border-top: 1px solid #ddd;
+    background-color: white;
+}
+
+.input-area input[type="text"] {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    margin-right: 10px;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+.input-area button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.input-area button:hover {
+    background-color: #0056b3;
+}
+
+/* ==================================== */
+/* RESPONSIVE DESIGN */
+/* ==================================== */
+@media only screen and (max-width: 992px) {
+    .site-header {
+        padding: 0 20px;
+    }
+    .manga-content-wrapper {
+        gap: 20px;
+    }
+    .manga-cover img {
+        width: 200px;
+        height: 280px;
+    }
+    .manga-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    /* Header Mobile Toggle */
+    .site-header {
+        justify-content: space-between;
+        padding: 0 15px;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: white;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 10px 0;
+        align-items: flex-start;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+        padding: 8px 20px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .menu-icon {
+        display: block;
+        z-index: 1001;
+    }
+    
+    .search {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .search-input {
+        width: 80%;
+    }
+
+    /* Manga Detail Mobile View */
+    .manga-detail-container {
+        padding-top: 30px;
+    }
+    
+    .manga-content-wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .manga-cover img {
+        width: 150px;
+        height: 220px;
+    }
+
+    .manga-title {
+        font-size: 1.6rem;
+    }
+
+    .action-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .add-to-library, .start-reading {
+        flex-grow: 1;
+        width: calc(50% - 10px);
+    }
+
+    .manga-meta {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .tag-list {
+        justify-content: center;
+    }
+}
+
+/* ==================================== */
+/* CHAPTER LIST STYLES (Daftar Chapter) - Disesuaikan untuk Font Lebih Besar */
+/* ==================================== */
+.chapter-list-section {
+
+    margin: 40px auto 60px auto;
+    padding: 0 20px;
+}
+
+.chapter-list-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.chapter-list-header h2 {
+    /* Meningkatkan ukuran judul section */
+    font-size: 1.4rem; 
+    font-weight: 700; /* Membuat lebih tebal */
+    margin: 0;
+    color: #333;
+}
+
+.chapter-list-header .latest-icon {
+    font-size: 1.6rem;
+    color: #ffc107;
+    margin-right: 10px;
+}
+
+.chapter-list-header .sort-icon {
+    margin-left: auto;
+    color: #999;
+    font-size: 1.4rem; /* Icon lebih besar */
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.chapter-list-header .sort-icon:hover {
+    color: #ff6600;
+}
+
+.chapter-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px 30px;
+}
+
+.chapter-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0; /* Padding sedikit lebih besar */
+    text-decoration: none; 
+    color: #333;
+    /* Font item chapter ditingkatkan */
+    font-size: 1.05rem; 
+    transition: background-color 0.2s;
+    border-bottom: 1px solid #f0f0f0; /* Garis pemisah sedikit lebih jelas */
+}
+
+.chapter-item:hover {
+    background-color: #fcfcfc;
+    color: #ff6600;
+}
+
+.chapter-number {
+    /* Membuat nomor chapter lebih tebal dan sedikit lebih besar */
+    font-weight: 700; 
+    font-size: 1.1rem; 
+}
+
+.chapter-date {
+    /* Tanggal sedikit lebih besar dari sebelumnya */
+    font-size: 0.95rem; 
+    color: #777;
+}
+
+.chapter-item:hover .chapter-date {
+    color: #ff6600;
+}
+
+/* Penataan "Show more" */
+.show-more-container {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding-top: 25px; /* Jarak lebih banyak */
+}
+
+.show-more-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 600;
+    /* Font "Show more" ditingkatkan */
+    font-size: 1.0rem; 
+    transition: color 0.2s;
+}
+
+/* Responsif untuk Daftar Chapter (Penyesuaian Mobile) */
+@media only screen and (max-width: 600px) {
+    .chapter-grid {
+        grid-template-columns: 1fr; 
+        gap: 0;
+    }
+    
+    .chapter-item {
+        padding: 14px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 1.05rem; /* Menjaga ukuran yang lebih besar di mobile */
+    }
+}
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    background-color: #222;
+    color: #fff;
+    bottom: 0;
+    left: 0;
+    font-size: 14px;
+}
